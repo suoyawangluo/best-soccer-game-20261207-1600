@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Strikers — Ember Cup Final</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1424;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #cfe0f2;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    display: block;
+    background: #123a1e;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  .foot {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #8fb4d8;
+    text-align: center;
+    padding: 0 12px 16px;
+  }
+  .foot b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div class="foot"><b>Sunset Strikers</b> — Ember Cup Final · 5-a-side · WASD/Arrows move · SHIFT sprint · SPACE shoot · X pass · Click to pass · R restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
